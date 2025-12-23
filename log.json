@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "mapping": "Enemies-to-Lovers",
+    "reasoning": "Identified enemies-to-lovers dynamic in workplace setting."
+  },
+  {
+    "id": 2,
+    "mapping": "Espionage",
+    "reasoning": "Specific spy-craft markers found in snippet."
+  },
+  {
+    "id": 3,
+    "mapping": "Gothic",
+    "reasoning": "Atmospheric haunted house tropes match Gothic category."
+  },
+  {
+    "id": 4,
+    "mapping": "Cyberpunk",
+    "reasoning": "Tech-heavy setting (AI/Tokyo) takes precedence over generic tags."
+  },
+  {
+    "id": 5,
+    "mapping": "Legal Thriller",
+    "reasoning": "Courtroom context identified; overrides generic Action tag."
+  },
+  {
+    "id": 6,
+    "mapping": "[UNMAPPED]",
+    "reasoning": "Non-fiction/Instructional content filtered out."
+  },
+  {
+    "id": 7,
+    "mapping": "Second Chance",
+    "reasoning": "Reunion trope detected."
+  },
+  {
+    "id": 8,
+    "mapping": "Hard Sci-Fi",
+    "reasoning": "Detailed scientific focus maps to Hard Sci-Fi."
+  },
+  {
+    "id": 9,
+    "mapping": "Slasher",
+    "reasoning": "Classic slasher motif overrides misleading user tags (e.g., Ghost)."
+  },
+  {
+    "id": 10,
+    "mapping": "[UNMAPPED]",
+    "reasoning": "Non-fiction/Instructional content filtered out."
+  }
+]
